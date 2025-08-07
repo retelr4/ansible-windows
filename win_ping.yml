@@ -1,0 +1,7 @@
+---
+- name: Test conexión WinRM a Windows
+  hosts: all
+  gather_facts: no
+  tasks:
+    - name: Hacer ping al host Windows
+      win_ping:
